@@ -1,5 +1,7 @@
 # Bottomless Water
 
+**Version:** 4.0.2
+
 Bottomless Water keeps every owned liquid container topped up with fresh water — automatically, efficiently, and only for the players you allow.
 
 Drop a water purifier, water catcher, or any liquid container and Bottomless Water keeps it full so your players never run dry. It's built for busy servers: a round-robin scheduler spreads the work across ticks, permissions are re-checked every tick, and disk writes are debounced.
@@ -77,4 +79,10 @@ English, Spanish, Russian, Latin, Simplified Chinese, German, French, and Portug
 
 ## Notes
 
-Only owned containers are affected (OwnerID != 0). Requires Oxide/uMod 2.0.7022+ (verified through 2.0.7423).
+Only owned containers are affected (OwnerID != 0). Requires Oxide/uMod 2.0.7022+ (verified through 2.0.7423). No other plugin dependencies.
+
+---
+
+## License
+
+GPL-3.0 — see [LICENSE](LICENSE) for the full terms.

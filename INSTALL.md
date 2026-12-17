@@ -1,4 +1,4 @@
-# Installation Guide — BottomlessWater 3.4.6
+# Installation Guide — BottomlessWater 4.0.2
 
 This guide covers installing, updating, configuring, and removing BottomlessWater on a Rust server running Oxide / uMod.
 
@@ -9,6 +9,7 @@ This guide covers installing, updating, configuring, and removing BottomlessWate
 - A Rust server with Oxide / uMod **2.0.7022 or newer** installed and running. (Verified through 2.0.7423.) If you don't have Oxide yet, follow the [official uMod install guide](https://umod.org/games/rust).
 - File access to the server (FTP, SFTP, or shell).
 - The ability to issue server console / RCON commands (in-game F1 console as an admin, or RCON tool of your choice).
+- Dependencies: none — the plugin is standalone.
 
 ---
 
@@ -47,7 +48,7 @@ In server console:
 oxide.plugins
 ```
 
-You should see `Bottomless Water (3.4.6) by gjdunga` in the list.
+You should see `Bottomless Water (4.0.2) by gjdunga` in the list.
 
 As a player with `bottomlesswater.use` permission, run:
 
@@ -107,7 +108,7 @@ Then delete:
 - (Optional) `oxide/config/BottomlessWater.json`
 - (Optional) `oxide/data/BottomlessWaterData.json`
 - (Optional) `oxide/logs/BottomlessWater.txt`
-- (Optional) `oxide/lang/{en,es,ru,la}/BottomlessWater.json`
+- (Optional) `oxide/lang/{en,es,ru,la,zh-CN,de,fr,pt}/BottomlessWater.json`
 
 Permissions registered by the plugin are released automatically when the plugin is unloaded.
 
@@ -124,3 +125,7 @@ Permissions registered by the plugin are released automatically when the plugin 
 | Plugin log says `Could not resolve 'water' ItemDefinition`. | Rust update changed the item shortname. | Open an issue with the Rust version. `FillEmptyContainers` will be disabled until resolved. |
 
 For anything else, attach the contents of `oxide/logs/BottomlessWater.txt` and the line from `oxide.log` to a GitHub issue.
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE) for the full terms.
