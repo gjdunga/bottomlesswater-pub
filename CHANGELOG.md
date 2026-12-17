@@ -3,6 +3,11 @@
 All notable changes to BottomlessWater are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Dates are UTC.
 
+## [4.0.1] - 2026-12-17
+
+### Changed
+- Maintenance release: refreshed the build and release tooling and verified compatibility against the latest Oxide and Carbon upstream references. No gameplay, configuration, or API changes.
+
 ## [4.0.0] - 2026-06-09
 
 ### Changed
